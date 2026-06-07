@@ -1,8 +1,9 @@
-from rich.console import Console
-from rich.panel import Panel
-from rich.table import Table
+teams = {
+    "England":{
+        "attack":88,
+        "defense":90,
+        "star_player": "Nitin_Kanathiya"
+    }    
+}
 
-console = Console()
-
-console.print(Panel("_______Welcome to predictor of Fifa World Cup 2026________", style="Yellow"))
-console.print(Table)
+print(teams["England"]['star_player'])

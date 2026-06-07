@@ -1,8 +1,10 @@
 import requests
 import json
+from dotenv import load_dotenv
 import os
 
-API_KEY = "faf0ad4e7ef6f0105a9ca38034cc2a71"
+load_dotenv()
+API_KEY = os.getenv("API_KEY")
 BASE_URL = "https://v3.football.api-sports.io"
 
 headers = {
