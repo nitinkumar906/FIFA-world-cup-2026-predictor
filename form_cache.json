@@ -1,0 +1,92 @@
+{
+    "England": {
+        "form": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "W"
+        ],
+        "form_score": 15
+    },
+    "France": {
+        "form": [
+            "W",
+            "W",
+            "D",
+            "W",
+            "W"
+        ],
+        "form_score": 13
+    },
+    "Brazil": {
+        "form": [
+            "D",
+            "D",
+            "W",
+            "D",
+            "L"
+        ],
+        "form_score": 6
+    },
+    "Argentina": {
+        "form": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "W"
+        ],
+        "form_score": 15
+    },
+    "Germany": {
+        "form": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "W"
+        ],
+        "form_score": 15
+    },
+    "Spain": {
+        "form": [
+            "W",
+            "W",
+            "W",
+            "W",
+            "D"
+        ],
+        "form_score": 13
+    },
+    "Portugal": {
+        "form": [
+            "W",
+            "W",
+            "D",
+            "L",
+            "W"
+        ],
+        "form_score": 10
+    },
+    "Netherlands": {
+        "form": [
+            "W",
+            "W",
+            "W",
+            "D",
+            "W"
+        ],
+        "form_score": 13
+    },
+    "Belgium": {
+        "form": [
+            "W",
+            "D",
+            "W",
+            "D",
+            "W"
+        ],
+        "form_score": 11
+    }
+}

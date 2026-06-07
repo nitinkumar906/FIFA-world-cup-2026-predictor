@@ -5,13 +5,23 @@ from rich.console import Console
 from rich.panel import Panel
 from rich.table import Table
 
-# 2. INITIALIZE CONSOLE ONCE
 console = Console()
+
+# --- HELPER FUNCTION ---
+def format_form(form):
+    result = ""
+    for r in form:
+        if r == "W":
+            result += "[bold green] W [/bold green]"
+        elif r == "D":
+            result += "[bold yellow] D [/bold yellow]"
+        else:
+            result += "[bold red] L [/bold red]"
+    return result
 
 # --- UI: TITLE AND TEAM DATABASE ---
 console.print(Panel("🏆 FIFA World Cup 2026 Predictor 🏆", style="bold green", expand=False))
 
-# Create and print the table OUTSIDE the loop so it only prints once
 table = Table(title="Available Teams", title_style="bold yellow")
 table.add_column("Team", style="cyan")
 table.add_column("Star Player", style="yellow")
@@ -20,14 +30,13 @@ for team in teams:
     table.add_row(team, teams[team]["star_player"])
 
 console.print(table)
-console.print() # Adds a little blank space before asking for input
+console.print()
 
 # --- FIRST TEAM SELECTION ---
 while True:
     your_team = input("Select your 1st winning team: ")
     
     if your_team in teams:
-        # Added Rich color formatting to the feedback
         console.print(f"[bold green]Great choice! You selected {your_team}.[/bold green]\n")
         break  
     else:
@@ -49,8 +58,10 @@ while True:
 
 # --- THE MATCH ---
 show_preview(your_team, your_team1, teams)       
-winner, chance = predict_winner(your_team, your_team1)
 
-# 3. PRINT RESULT (Using the console we already initialized at the top)
-result_text = f"Prediction: [bold cyan]{winner}[/bold cyan] with a [bold yellow]{chance}%[/bold yellow] chance will win the match!"
-console.print(Panel(result_text, border_style="green", expand=False))
+winner, chance, form1, form2 = predict_winner(your_team, your_team1)
+
+console.print(f"\n[bold]Form {your_team}:[/bold]{format_form(form1)}")
+console.print(f"[bold]Form {your_team1}:[/bold]{format_form(form2)}")
+console.print(Panel(f"🏆 {winner} with {chance}% chance will win!", 
+                    border_style="green", expand=False))

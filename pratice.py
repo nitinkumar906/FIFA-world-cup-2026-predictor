@@ -1,17 +1,8 @@
-team = {
-    "name": "France",
-    "attack": 92,
-    "defense": 85
-}
+from rich.console import Console
+from rich.panel import Panel
+from rich.table import Table
 
+console = Console()
 
-print(team.get("attack"))
-
-# stamina = team["stamina"]
-print(team.get("stamina"))
-
-
-attack = team["attack"]
-print(attack)
-
-print(team["attack"])
+console.print(Panel("_______Welcome to predictor of Fifa World Cup 2026________", style="Yellow"))
+console.print(Table)
