@@ -1,24 +1,24 @@
-# world-cup-2026-predictor
-# 🏆 2026 World Cup Predictor Engine (MVP)
+# 🏆 FIFA World Cup 2026 Predictor
 
-An interactive, Python-based simulator that predicts match outcomes for the upcoming World Cup using team attributes, environmental modifiers, and randomized match logic. 
+## 📖 About the Project
+The FIFA World Cup 2026 Predictor is a modular, Python-based Command Line Interface (CLI) application. It allows users to browse a database of international football teams, view their core statistics (Attack, Defense, Midfield) and star players, and simulate a head-to-head match between two chosen nations. 
 
-**Note:** This Minimum Viable Product (MVP) was built as a final project for Stanford's Code in Place. 
+The application features a fully custom algorithmic prediction engine that calculates weighted win probabilities based on team stats, all presented in a beautifully styled, interactive terminal UI.
 
 ## ⚙️ Features
-* **Stat-Based Match Engine:** Calculates outcomes using pre-set Attack, Midfield, and Defense ratings for top international squads.
-* **Environmental Modifiers:** Adjusts team performance based on venue climates (e.g., altitude in Mexico City, humidity in Miami) to simulate real-world conditions.
-* **Interactive CLI:** A Command Line Interface that allows the user to select a team to manage and guides them through the tournament stages.
+* **Interactive UI:** Built using the `rich` Python library for dynamic tables, side-by-side data panels, and color-coded terminal outputs.
+* **Modular Architecture:** Clean separation of concerns across multiple files (`main.py`, `teams.py`, `display.py`, `predictor.py`).
+* **Input Validation:** Robust error handling that prevents duplicate team selections and invalid inputs.
 
-## 🛠️ Built With
-* **Python 3**
-* Native data structures (Dictionaries and Lists) for database management.
-* Core control flow (While/For loops, If/Else logic).
-* The `random` module for match unpredictability.
+## 🚀 How to Run the Application
 
-## 🚀 How to Run Locally
-1. Clone this repository to your local machine.
-2. Ensure you have Python installed.
-3. Open your terminal, navigate to the project folder, and run:
-   ```bash
-   python main.py
+**1. Install the required libraries**
+This project relies on the `rich` library to render the UI. Install it via your terminal:
+```bash
+pip install rich
+
+
+(Note: If you are on Windows and this fails, try python -m pip install rich)
+
+
+Project by :- Nitin Kanathiya
