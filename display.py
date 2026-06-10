@@ -32,7 +32,7 @@ def show_preview(team1, team2, teams_dict):
     layout.add_column()
 
     # 5. Place the panels and the VS text into the invisible columns
-    layout.add_row(panel1, "[bold yellow] ⚔️ VS ⚔️ [/bold yellow]", panel2)
+    layout.add_row(panel1, "[bold yellow]  VS  [/bold yellow]", panel2)
 
     # 6. Print the entire layout to the screen
     console.print()
