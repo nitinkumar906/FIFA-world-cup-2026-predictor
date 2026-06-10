@@ -163,9 +163,6 @@ This is a learning project — contributions and suggestions are welcome!
 
 This project is open source and available under the MIT License.
 
----
-
-Made with ❤️ while learning Python
 
 *Happy predicting! May your favorite team always win... in simulation at least 😉*
 
