@@ -8,7 +8,7 @@ Built with love while learning Python — clean code, beautiful terminal UI, and
 
 ---
 
-## ✨ Features
+##  Features
 
 - Realistic Team Database: Detailed squad lists, attack/defense/midfield ratings, and star players for 9 top teams.
 - Smart Prediction Engine: Combines static ratings with weighted live form (last 5 matches).
@@ -19,7 +19,7 @@ Built with love while learning Python — clean code, beautiful terminal UI, and
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### 1. Clone the Repository
 ```bash
@@ -47,7 +47,7 @@ python main.py
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 world-cup-predictor/
@@ -63,7 +63,7 @@ world-cup-predictor/
 
 ---
 
-## 🧠 How It Works
+##  How It Works
 
 ### Team Ratings (teams.py)
 Each team has:
@@ -104,7 +104,7 @@ Uses Rich panels and tables to show beautiful side-by-side team comparison with 
 
 ---
 
-## 🎨 Example Output
+## Example Output
 
 When you run the program, you'll see:
 - A nice title banner
@@ -115,7 +115,7 @@ When you run the program, you'll see:
 
 ---
 
-## 💡 Learning Highlights
+##  Learning Highlights
 
 This project helped me practice:
 - Modular code design (`import` from other files)
@@ -140,7 +140,7 @@ This project helped me practice:
 
 ---
 
-## ⚠️ Notes
+##  Notes
 
 - The API has daily limits — that's why caching is implemented.
 - Squads and ratings are based on recent knowledge (as of 2025/2026 season).
@@ -148,7 +148,7 @@ This project helped me practice:
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 This is a learning project — contributions and suggestions are welcome!
 
@@ -159,16 +159,13 @@ This is a learning project — contributions and suggestions are welcome!
 
 ---
 
-## 📜 License
+##  License
 
 This project is open source and available under the MIT License.
 
----
 
-Made with ❤️ while learning Python
-
-*Happy predicting! May your favorite team always win... in simulation at least 😉*
+*Happy predicting! May your favorite team always win... in simulation at least
 
 ---
 
-Star the repo if you enjoyed it! ⭐
+Star the repo if you enjoyed it! 
